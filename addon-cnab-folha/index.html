@@ -1,0 +1,1335 @@
+
+<!doctype html>
+<html lang="pt" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+        <link rel="canonical" href="https://vinirmarques.github.io/DocAddonsTOTVS/addon-cnab-folha/">
+      
+      
+        <link rel="prev" href="../addon-cnab-a-pagar/">
+      
+      
+        <link rel="next" href="../addon-cnab-extrato-bancario/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.4">
+    
+    
+      
+        <title>CNAB Folha - TOTVS ADDONS</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.484c7ddc.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="orange">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#cnab-folha" class="md-skip">
+          Ir para o conteúdo
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Cabeçalho">
+    <a href=".." title="TOTVS ADDONS" class="md-header__button md-logo" aria-label="TOTVS ADDONS" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            TOTVS ADDONS
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              CNAB Folha
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="orange"  aria-label="Modo escuro"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Modo escuro" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="orange"  aria-label="Modo claro"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Modo claro" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Buscar" placeholder="Buscar" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Pesquisar">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Limpar" aria-label="Limpar" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Inicializando a pesquisa
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/vinirmarques/DocAddonsTOTVS" title="Ir ao repositório" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navegação" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="TOTVS ADDONS" class="md-nav__button md-logo" aria-label="TOTVS ADDONS" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    TOTVS ADDONS
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/vinirmarques/DocAddonsTOTVS" title="Ir ao repositório" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Início
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Addons
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Addons
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../addon-cnab-a-receber/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CNAB a Receber
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../addon-cnab-a-pagar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CNAB a Pagar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CNAB Folha
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CNAB Folha
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Índice">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Índice
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-visao-geral" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Visão Geral
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-bancos-contemplados" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Bancos Contemplados
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-fluxo-operacional" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Fluxo Operacional
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-rotinas-do-pacote" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Rotinas do Pacote
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-parametros" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Parâmetros
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-pontos-de-entrada-padrao" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. Pontos de Entrada Padrão
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-pontos-de-entrada-especificos-addon" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7. Pontos de entrada específicos ADDON
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-see-parametros-de-banco" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8. (SEE - Parâmetros de Banco)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#9-campos-padroes-see-parametros-de-banco" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9. Campos Padrões (SEE - Parâmetros de Banco)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#10-campos-personalizados-sa2-cadastro-de-fornecedores" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10. Campos personalizados (SA2 - Cadastro de Fornecedores)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#11-campos-padroes-se1-contas-a-receber" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        11. Campos Padrões (SE1 - Contas a Receber)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#12-manual-de-operacao" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        12. Manual de Operação
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../addon-cnab-extrato-bancario/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CNAB Extrato Bancario
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Índice">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Índice
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-visao-geral" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Visão Geral
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-bancos-contemplados" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Bancos Contemplados
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-fluxo-operacional" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Fluxo Operacional
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-rotinas-do-pacote" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Rotinas do Pacote
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-parametros" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Parâmetros
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-pontos-de-entrada-padrao" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. Pontos de Entrada Padrão
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-pontos-de-entrada-especificos-addon" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7. Pontos de entrada específicos ADDON
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-see-parametros-de-banco" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8. (SEE - Parâmetros de Banco)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#9-campos-padroes-see-parametros-de-banco" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9. Campos Padrões (SEE - Parâmetros de Banco)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#10-campos-personalizados-sa2-cadastro-de-fornecedores" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10. Campos personalizados (SA2 - Cadastro de Fornecedores)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#11-campos-padroes-se1-contas-a-receber" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        11. Campos Padrões (SE1 - Contas a Receber)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#12-manual-de-operacao" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        12. Manual de Operação
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+    <a href="https://github.com/vinirmarques/DocAddonsTOTVS/edit/master/docs/addon-cnab-folha.md" title="Editar esta página" class="md-content__button md-icon" rel="edit">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M10 20H6V4h7v5h5v3.1l2-2V8l-6-6H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h4zm10.2-7c.1 0 .3.1.4.2l1.3 1.3c.2.2.2.6 0 .8l-1 1-2.1-2.1 1-1c.1-.1.2-.2.4-.2m0 3.9L14.1 23H12v-2.1l6.1-6.1z"/></svg>
+    </a>
+  
+  
+
+
+<h1 id="cnab-folha">CNAB Folha<a class="headerlink" href="#cnab-folha" title="Permanent link">&para;</a></h1>
+<div class="confluence-card">
+<details class="custom-expand" open="open">
+<summary>
+  <span class="summary-title"><span class="summary-number">01.</span> Visão Geral</span>
+</summary>
+<div class="content-body">
+<h3 id="1-visao-geral">1. Visão Geral<a class="headerlink" href="#1-visao-geral" title="Permanent link">&para;</a></h3>
+<p>Este produto tem por objetivo otimizar o processo de pagamento de Funcionários.</p>
+<p><strong>Principais vantagens do produto:</strong></p>
+<ul>
+<li>Automatização do processo de pagamento de líquidos da Folha com transferência de arquivos CNAB junto ao Banco (remessa).</li>
+</ul>
+<p>Este manual tem como objetivo auxiliar na utilização das novas funcionalidades disponibilizadas pelo Pacote.</p>
+</div>
+</details>
+<details class="custom-expand">
+<summary>
+  <span class="summary-title"><span class="summary-number">02.</span> Bancos Contemplados</span>
+</summary>
+<div class="content-body">
+<h3 id="2-bancos-contemplados">2. Bancos Contemplados<a class="headerlink" href="#2-bancos-contemplados" title="Permanent link">&para;</a></h3>
+<table class="banks-table">
+<thead>
+    <tr>
+      <th>Banco</th>
+      <th>Modelo</th>
+      <th>Segmentos</th>
+    </tr>
+  </thead>
+<tbody>
+    <tr>
+      <td><strong>BRADESCO (237)</strong></td>
+      <td>500 posições (PAG-FOR)<br>240 posições (FEBRABAN)</td>
+      <td><strong>Segmento A</strong><br>- Crédito em Conta Corrente<br>- Crédito em Conta Poupança<br>- Ordem de Pagamento, sem aviso ao favorecido.<br><strong>Segmento B</strong><br>- DOC<br>- TED</td>
+    </tr>
+    <tr>
+      <td><strong>ITAÚ (341) SISPAG</strong></td>
+      <td>240 posições (SISPAG)<br>240 posições (FEBRABAN)</td>
+      <td><strong>Segmento A</strong><br>- Crédito em Conta Corrente<br>- Crédito em Conta Poupança<br>- Ordem de Pagamento, sem aviso ao favorecido.<br><strong>Segmento B</strong><br>- DOC<br>- TED</td>
+    </tr>
+     <tr>
+      <td><strong>CAIXA (104)</strong></td>
+      <td>240 posições (SIACC)</td>
+      <td><strong>Segmento A</strong><br>- Crédito em Conta Corrente<br>- Crédito em Conta Poupança<br>- Ordem de Pagamento, sem aviso ao favorecido.<br><strong>Segmento B</strong><br>- DOC<br>- TED</td>
+    </tr>
+     <tr>
+      <td><strong>B.BRASIL (001)</strong></td>
+      <td>240 posições (FEBRABAN)</td>
+      <td><strong>Segmento A</strong><br>- Crédito em Conta Corrente<br>- Crédito em Conta Poupança<br>- Ordem de Pagamento, sem aviso ao favorecido.<br><strong>Segmento B</strong><br>- DOC<br>- TED</td>
+    </tr>
+     <tr>
+      <td><strong>SICREDI (748)</strong></td>
+      <td>240 posições (FEBRABAN)</td>
+      <td><strong>Segmento A</strong><br>- Crédito em Conta Corrente<br>- Crédito em Conta Poupança<br>- Ordem de Pagamento, sem aviso ao favorecido.<br><strong>Segmento B</strong><br>- DOC<br>- TED</td>
+    </tr>
+  </tbody>
+</table>
+</div>
+</details>
+<details class="custom-expand">
+<summary>
+  <span class="summary-title"><span class="summary-number">03.</span> Fluxo Operacional</span>
+</summary>
+<div class="content-body">
+<h3 id="3-fluxo-operacional">3. Fluxo Operacional<a class="headerlink" href="#3-fluxo-operacional" title="Permanent link">&para;</a></h3>
+<p><img alt="Fluxo Operacional" class="flow-image" src="../assets/Fluxograma.png" /></p>
+</div>
+</details>
+<details class="custom-expand">
+<summary>
+  <span class="summary-title"><span class="summary-number">04.</span> Rotinas do Pacote</span>
+</summary>
+<div class="content-body">
+<h3 id="4-rotinas-do-pacote">4. Rotinas do Pacote<a class="headerlink" href="#4-rotinas-do-pacote" title="Permanent link">&para;</a></h3>
+<table class="banks-table">
+<thead>
+    <tr>
+      <th>Função</th>
+      <th>Descriçãp</th>
+      <th>Chamada</th>
+    </tr>
+  </thead>
+<tbody>
+    <tr>
+      <td><strong>P003C01</strong></td>
+      <td>Rotina centralizadora para implementação de Pontos de Entrada para integração do módulo x pacote.</td>
+      <td>---</td>
+    </tr>
+    <tr>
+      <td><strong>X003C01</strong></td>
+      <td>Rotina centralizadora de funções genéricas do pacote.</td>
+      <td>---</td>
+    </tr>
+     <tr>
+      <td><strong>UPD003C</strong></td>
+      <td> Programa compatibilizador do Dicionário de Dados para aplicação do pacote.</td>
+      <td>---</td>
+    </tr>
+  </tbody>
+</table>
+</div>
+</details>
+<details class="custom-expand">
+<summary>
+  <span class="summary-title"><span class="summary-number">05.</span> Parâmetros</span>
+</summary>
+<div class="content-body">
+<h3 id="5-parametros">5. Parâmetros<a class="headerlink" href="#5-parametros" title="Permanent link">&para;</a></h3>
+<table class="banks-table">
+<thead>
+    <tr>
+      <th>Nome</th>
+      <th>Tipo</th>
+      <th>Descrição</th>
+      <th>Conteúdo</th>
+    </tr>
+  </thead>
+<tbody>
+    <tr>
+      <td><strong>P003C01</strong></td>
+      <td>Lógico</td>
+      <td>Ativa utilizacao do ADD-ON CNAB Folha Pagto</td>
+      <td>.T.</td>
+    </tr>
+  </tbody>
+</table>
+</div>
+</details>
+<details class="custom-expand">
+<summary>
+  <span class="summary-title"><span class="summary-number">06.</span> Pontos de Entrada Padrão X Compatibilização ADD-ON</span>
+</summary>
+<div class="content-body">
+<h3 id="6-pontos-de-entrada-padrao">6. Pontos de Entrada Padrão<a class="headerlink" href="#6-pontos-de-entrada-padrao" title="Permanent link">&para;</a></h3>
+<table class="banks-table">
+<thead>
+    <tr>
+      <th>Nome</th>      
+      <th>Descrição</th>
+      <th>Implementação</th>
+    </tr>
+  </thead>
+<tbody>
+    <tr>
+      <td><strong>GP410ARQ</strong></td>
+      <td>Ponto de Entrada na geração <strong>CNAB</strong> de Líquidos de funcionários executado antes de iniciar o processamento.</td>
+      <td markdown="1">
+<div class="highlight"><pre><span></span><code>// Chamada específica para uso do ADD-ON de CNAB FOLHA DE PAGAMENTO 
+If ExistBlock(&quot;P003C01&quot;)
+    U_P003C01(&quot;GP410ARQ&quot;)
+EndIf
+</code></pre></div>
+</td>
+    </tr>
+    <tr>
+      <td><strong>GP410DES</strong></td>
+      <td>Ponto de Entrada na geração <strong>CNAB</strong> de Líquidos de funcionários executado no processamento de cada registro/movimento para efetuar filtro.</td>
+      <td markdown="1">
+<div class="highlight"><pre><span></span><code>// Chamada específica para uso do ADD-ON de CNAB FOLHA DE PAGAMENTO
+If ExistBlock(&quot;P003C01&quot;)
+    lRet := U_P003C01(&quot;GP410DES&quot;)
+EndIf
+</code></pre></div>
+</td>
+    </tr>
+    <tr>
+      <td><strong>GP450ARQ</strong></td>
+      <td>Ponto de Entrada na geração <strong>SISPAG</strong> de Líquidos de funcionários executado antes de iniciar o processamento.</td>
+      <td markdown="1">
+<div class="highlight"><pre><span></span><code>//  Chamada específica para uso do ADD-ON de CNAB FOLHA DE PAGAMENTO
+If ExistBlock(&quot;P003C01&quot;)
+    U_P003C01(&quot;GP450ARQ&quot;)
+EndIf
+</code></pre></div>
+</td>
+    </tr>
+    <tr>
+      <td><strong>GP450DES</strong></td>
+      <td>Ponto de Entrada na geração <strong>SISPAG</strong> de Líquidos de funcionários executado no processamento de cada registro/movimento para efetuar filtro.</td>
+      <td markdown="1">
+<div class="highlight"><pre><span></span><code>//  Chamada específica para uso do ADD-ON de CNAB FOLHA DE PAGAMENTO
+If ExistBlock(&quot;P003C01&quot;)
+    lRet := U_P003C01(&quot;GP450DES&quot;)
+EndIf
+</code></pre></div>
+</td>
+    </tr>
+  </tbody>
+</table>
+</div>
+</details>
+<details class="custom-expand">
+<summary>
+  <span class="summary-title"><span class="summary-number">07.</span> Pontos de entrada específicos ADDON</span>
+</summary>
+<div class="content-body">
+<h3 id="7-pontos-de-entrada-especificos-addon">7. Pontos de entrada específicos ADDON<a class="headerlink" href="#7-pontos-de-entrada-especificos-addon" title="Permanent link">&para;</a></h3>
+<p><strong>Não há pontos de entrada específicos para este ADDON</strong></p>
+</div>
+</details>
+<details class="custom-expand">
+<summary>
+  <span class="summary-title"><span class="summary-number">08.</span> Campos Personalizados (SEE - Parâmetros de Banco)</span>
+</summary>
+<div class="content-body">
+<h3 id="8-see-parametros-de-banco">8. (SEE - Parâmetros de Banco)<a class="headerlink" href="#8-see-parametros-de-banco" title="Permanent link">&para;</a></h3>
+<p><strong>Não há parâmetros de banco específicos para este ADDON</strong></p>
+</div>
+</details>
+<details class="custom-expand">
+<summary>
+  <span class="summary-title"><span class="summary-number">09.</span> Campos Padrões</span>
+</summary>
+<div class="content-body">
+<h3 id="9-campos-padroes-see-parametros-de-banco">9. Campos Padrões (SEE - Parâmetros de Banco)<a class="headerlink" href="#9-campos-padroes-see-parametros-de-banco" title="Permanent link">&para;</a></h3>
+<table class="banks-table">
+<thead>
+    <tr>
+      <th>Campo</th>
+      <th>Titulo de</th>
+      <th>Titulo para</th>
+      <th>Descrição de</th>
+      <th>Descrição para</th>
+      <th>Help de</th>
+      <th>Help para</th>
+    </tr>
+  </thead>
+<tbody>
+    <tr>
+      <td><strong>EE_FORMEN1</strong></td>
+      <td>---</td>
+      <td>---</td>
+      <td>---</td>
+      <td>---</td>
+      <td>---</td>
+      <td>---</td>
+    </tr>
+    <tr>
+      <td><strong>EE_FORMEN2</strong></td>
+      <td>---</td>
+      <td>---</td>
+      <td>---</td>
+      <td>---</td>
+      <td>---</td>
+      <td>---</td>
+    </tr>
+  </tbody>
+</table>
+</div>
+</details>
+<details class="custom-expand">
+<summary>
+  <span class="summary-title"><span class="summary-number">10.</span> Campos personalizados (SA2 - Cadastro de Fornecedores)</span>
+</summary>
+<div class="content-body">
+<h3 id="10-campos-personalizados-sa2-cadastro-de-fornecedores">10. Campos personalizados (SA2 - Cadastro de Fornecedores)<a class="headerlink" href="#10-campos-personalizados-sa2-cadastro-de-fornecedores" title="Permanent link">&para;</a></h3>
+<details class="field-expand">
+<summary>
+<span class="summary-title-sub"><span class="summary-number" style="color: #FF6000;">Campo</span> <strong>RA_X_DVCTA</strong></span>
+</summary>
+<div class="content-body">
+<table class="banks-table">
+<tbody>
+    <tr>
+      <th>Tipo</th><td>Caracter</td>
+      <th>Tamanho</th><td>2</td>
+      <th>Decimal</th><td>0</td>
+      <th>Formato</th><td>@!</td>
+    </tr>
+    <tr>
+      <th>Contexto</th><td>Real</td>
+      <th>Propriedade</th><td>Alterar</td>
+      <th>Obrigatório</th><td>N</td>
+      <th>Browse</th><td>N</td>
+    </tr>
+    <tr>
+      <th>Título</th><td colspan="7">DV Conta</td>
+    </tr>
+    <tr>
+      <th>Descrição</th><td colspan="7">Digito Verificador Conta</td>
+    </tr>
+  </tbody>
+</table>
+<h4 id="help"><strong>Help</strong><a class="headerlink" href="#help" title="Permanent link">&para;</a></h4>
+<div class="help-box">
+<p>Digito Verificador da Conta para pagamento de Salario do Funcionario.</p>
+</div>
+<h4 id="configuracoes-adicionais"><strong>Configurações adicionais</strong><a class="headerlink" href="#configuracoes-adicionais" title="Permanent link">&para;</a></h4>
+<table class="banks-table">
+<tbody>
+    <tr><th>F3</th><td>---</td></tr>
+    <tr><th>Modo Edição</th><td>---</td></tr>
+    <tr><th>Val. Usuário</th><td>---</td></tr>
+    <tr><th>Lista Opções</th><td>---</td></tr>
+    <tr><th>Inicializador</th><td>---</td></tr>
+    <tr><th>Ini. Browse</th><td>---</td></tr>
+  </tbody>
+</table>
+</div>
+</details>
+<details class="field-expand">
+<summary>
+<span class="summary-title-sub"><span class="summary-number" style="color: #FF6000;">Campo</span> <strong>RA_X_FLCTO</strong></span>
+</summary>
+<div class="content-body">
+<table class="banks-table">
+<tbody>
+    <tr>
+      <th>Tipo</th><td>Caracter</td>
+      <th>Tamanho</th><td>1</td>
+      <th>Decimal</th><td>0</td>
+      <th>Formato</th><td>@!</td>
+    </tr>
+    <tr>
+      <th>Contexto</th><td>Real</td>
+      <th>Propriedade</th><td>Alterar</td>
+      <th>Obrigatório</th><td>N</td>
+      <th>Browse</th><td>N</td>
+    </tr>
+    <tr>
+      <th>Título</th><td colspan="7">Forma Pagto</td>
+    </tr>
+    <tr>
+      <th>Descrição</th><td colspan="7">Forma de Pagamento CNAB</td>
+    </tr>
+  </tbody>
+</table>
+<h4 id="help_1"><strong>Help</strong><a class="headerlink" href="#help_1" title="Permanent link">&para;</a></h4>
+<div class="help-box">
+<p>Forma de pagamento de Salario via CNAB / SISPAG para filtro na geracao do arquivo.</p>
+</div>
+<h4 id="configuracoes-adicionais_1"><strong>Configurações adicionais</strong><a class="headerlink" href="#configuracoes-adicionais_1" title="Permanent link">&para;</a></h4>
+<table class="banks-table">
+<tbody>
+    <tr><th>F3</th><td>---</td></tr>
+    <tr><th>Modo Edição</th><td>---</td></tr>
+    <tr><th>Val. Usuário</th><td>---</td></tr>
+    <tr><th>Lista Opções</th><td>1=Deposito Conta;2=Ordem Pagamento;3=Cartao Salario;</td></tr>
+    <tr><th>Inicializador</th><td>---</td></tr>
+    <tr><th>Ini. Browse</th><td>---</td></tr>
+  </tbody>
+</table>
+</div>
+</details>
+<details class="field-expand">
+<summary>
+<span class="summary-title-sub"><span class="summary-number" style="color: #FF6000;">Campo</span> <strong>RA_X_DVAGE</strong></span>
+</summary>
+<div class="content-body">
+<table class="banks-table">
+<tbody>
+    <tr>
+      <th>Tipo</th><td>Caracter</td>
+      <th>Tamanho</th><td>1</td>
+      <th>Decimal</th><td>0</td>
+      <th>Formato</th><td>@!</td>
+    </tr>
+    <tr>
+      <th>Contexto</th><td>Real</td>
+      <th>Propriedade</th><td>Alterar</td>
+      <th>Obrigatório</th><td>N</td>
+      <th>Browse</th><td>N</td>
+    </tr>
+    <tr>
+      <th>Título</th><td colspan="7">DV Agencia</td>
+    </tr>
+    <tr>
+      <th>Descrição</th><td colspan="7">    Digito Verificador Agencia</td>
+    </tr>
+  </tbody>
+</table>
+<h4 id="help_2"><strong>Help</strong><a class="headerlink" href="#help_2" title="Permanent link">&para;</a></h4>
+<div class="help-box">
+<p>Digito Verificador da Agencia para pagamento de Salario do Funcionario.</p>
+</div>
+<h4 id="configuracoes-adicionais_2"><strong>Configurações adicionais</strong><a class="headerlink" href="#configuracoes-adicionais_2" title="Permanent link">&para;</a></h4>
+<table class="banks-table">
+<tbody>
+    <tr><th>F3</th><td>---</td></tr>
+    <tr><th>Modo Edição</th><td>---</td></tr>
+    <tr><th>Val. Usuário</th><td>---</td></tr>
+    <tr><th>Lista Opções</th><td>---</td></tr>
+    <tr><th>Inicializador</th><td>---</td></tr>
+    <tr><th>Ini. Browse</th><td>---</td></tr>
+  </tbody>
+</table>
+</div>
+</details>
+</div>
+</details>
+<details class="custom-expand">
+<summary>
+  <span class="summary-title"><span class="summary-number">11.</span> Campos Padrões (SE1 - Contas a Receber)</span>
+</summary>
+<div class="content-body">
+<h3 id="11-campos-padroes-se1-contas-a-receber">11. Campos Padrões (SE1 - Contas a Receber)<a class="headerlink" href="#11-campos-padroes-se1-contas-a-receber" title="Permanent link">&para;</a></h3>
+<p><strong>Não há campos da SE1 para este ADDON</strong></p>
+</div>
+</details>
+<details class="custom-expand">
+<summary>
+  <span class="summary-title"><span class="summary-number">12.</span> Manual de Operação</span>
+</summary>
+<div class="content-body">
+<h3 id="12-manual-de-operacao">12. Manual de Operação<a class="headerlink" href="#12-manual-de-operacao" title="Permanent link">&para;</a></h3>
+<div class="content-body">
+<h4 id="1-cadastros">1. Cadastros<a class="headerlink" href="#1-cadastros" title="Permanent link">&para;</a></h4>
+<h5 id="11-parametros-para-cnabsispag">1.1 PARAMETROS PARA CNAB/SISPAG<a class="headerlink" href="#11-parametros-para-cnabsispag" title="Permanent link">&para;</a></h5>
+<p><strong>Módulo</strong> Gestão de Pessoal</p>
+<p>Atualizações -&gt; Definições de Cálculo -&gt; Manutenção de Tabelas</p>
+<p>Localizar e Alterar a tabela <strong>S052</strong> - Parâmetros para CNAB/SISPAG</p>
+<p>Neste cadastro são definidas as contas de cada banco da Empresa para débito dos pagamentos, assim como outras informações necessárias para a geração dos arquivos de remessa dos bancos. Lembrando que os bancos devem estar previamente cadastrados no módulo Financeiro.</p>
+<p>Exemplo de tela (dados fictícios):</p>
+<p><img alt="" class="flow-image" src="../assets/soffice.bin_7HBt6t3HFk.jpg" /></p>
+<p>Seu correto preenchimento é de suma importância, abaixo os principais campos que devem ser observados:</p>
+<ul>
+<li><strong style="color: #FF6000;">Filial</strong>: A parametrização pode ser diferenciada entre filiais se houver necessidade, caso contrário deverá manter o campo Filial em branco para que a tabela seja comum a todas as filiais.</li>
+<li><strong style="color: #FF6000;">Mês/Ano</strong>: Deixar em branco.</li>
+<li><strong style="color: #FF6000;">Sequencia</strong>: Automático</li>
+<li><strong style="color: #FF6000;">Código do Convênio</strong>: informar o número do convênio da sua Empresa junto ao banco correspondente ao código do contrato do serviço de pagamento, fornecido pelo banco.</li>
+<li><strong style="color: #FF6000;">Banco, Agência, DV Agência, Conta Débito, DV Conta</strong>: informe ou selecione via F3 as contas bancárias para débito do pagamento de salários (tabela SA6).</li>
+<li><strong style="color: #FF6000;">Sequencial Arquivo</strong>: identificador único de cada arquivo remessa gerado, por banco. Deixar em branco se for a primeira geração onde o sistema vai numerar automaticamente a cada geração do arquivo; caso contrário, informe o último sequencial já gerado.</li>
+</ul>
+<h5 id="12-cadastro-de-funcionarios">1.2 CADASTRO DE FUNCIONARIOS<a class="headerlink" href="#12-cadastro-de-funcionarios" title="Permanent link">&para;</a></h5>
+<p><strong>Módulo:</strong> Gestão de Pessoal</p>
+<p>Atualizações -&gt; Funcionário -&gt; Funcionários.</p>
+<p>No cadastro de funcionários, atentar para o preenchimento correto dos campos abaixo para utilização na geração do arquivo remessa:</p>
+<p><img alt="" class="flow-image" src="../assets/soffice.bin_YbcJ0QC9OS.jpg" /></p>
+<p>Seu correto preenchimento é de suma importância, abaixo os principais campos que devem ser observados para geração do CNAB:</p>
+<ul>
+<li><strong style="color: #FF6000;">Bco.Ag.D.Sal</strong>: informe o código do Banco e Agência para depósito do salário. Funcionários sem banco/agência/conta não serão gerados no arquivo CNAB/SISPAG.</li>
+<li><strong style="color: #FF6000;">Dig. Agência</strong>: Dígito verificador da agência, deve ficar separado do campo acima.</li>
+<li><strong style="color: #FF6000;">Sequencia</strong>: Dígito verificador da agência, deve ficar separado do campo acima.</li>
+<li><strong style="color: #FF6000;">Tipo.Cta.Sal</strong>:  informe o tipo da conta para depósito do salário, este campo será utilizado para filtro do funcionário na geração do arquivo CNAB/SISPAG:<br> 1 = Conta Corrente<br> 2 = Conta Poupança</li>
+<li><strong style="color: #FF6000;">Forma Pagto:</strong>:  informe o tipo do pagamento que será gerado no arquivo CNAB/SISPAG, este campo será utilizado para filtro do funcionário na geração:<br> 1 = Depósito (Crédito em Conta Corrente, Poupança, DOC, TED)<br> 2 = Ordem de Pagamento<br> 3 = Cartão Salário</li>
+<li><strong style="color: #FF6000;">Cta.Dep.Sal</strong>: informe o número da conta, sem o dígito verificador, para depósito do salário.</li>
+<li><strong style="color: #FF6000;">Díg. Conta</strong>: informe o dígito verificador da conta.</li>
+</ul>
+</div>
+</div>
+</details>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Voltar ao topo
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.sections", "navigation.expand", "navigation.indexes", "navigation.top", "search.suggest", "content.code.copy", "content.action.edit"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copiado para \u00e1rea de transfer\u00eancia", "clipboard.copy": "Copiar para \u00e1rea de transfer\u00eancia", "search.result.more.one": "Mais 1 nesta p\u00e1gina", "search.result.more.other": "Mais # nesta p\u00e1gina", "search.result.none": "Nenhum resultado encontrado", "search.result.one": "1 resultado encontrado", "search.result.other": "# resultados encontrados", "search.result.placeholder": "Digite para iniciar a busca", "search.result.term.missing": "Ausente", "select.version": "Selecione a vers\u00e3o"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.79ae519e.min.js"></script>
+      
+    
+  </body>
+</html>
