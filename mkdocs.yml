@@ -1,6 +1,6 @@
 site_name: TOTVS ADDONS
-site_url: https://SEUUSUARIO.github.io/cnab-folha/
-repo_url: https://github.com/SEUUSUARIO/cnab-folha
+site_url: https://vinirmarques.github.io/DocAddonsTOTVS/
+repo_url: https://github.com/vinirmarques/DocAddonsTOTVS
 
 theme:
   name: material
